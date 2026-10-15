@@ -6,8 +6,11 @@ mode, see [Web UI](Web-UI#settings-shared-by-every-mode).
 
 ![Text mode](images/mode-text.png)
 
-- Up to 500 characters. The counter below the field shows the length against the number of units
-  and how many lines the text needs.
+- Up to 500 characters. The counter below the field shows the length against the characters per
+  line (the units, plus those of extension devices when they extend the display) and how many lines
+  the text needs.
+- The text stays on the device: after a restart or power cut the display shows it again (since
+  ESPMaster 5.0.7).
 - **Longer than the display:** the text is split at word boundaries into lines that are shown one
   after another, each for about 3 seconds after the flaps have stopped. A word longer than the
   display is split with a hyphen.

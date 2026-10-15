@@ -10,12 +10,14 @@ here needs the **Submit** button of the main page.
 - **Connect directly to a different WiFi network** without the hotspot: **Scan for networks**, pick
   one, enter the password. The device drops the current WiFi at once; if the new one doesn't work,
   it returns to the previous network after about 15 seconds.
-- **DNS name** (mDNS): the device is also reachable as `http://<name>.local/`, default
-  `split-flap`. Letters, digits and hyphens, 1-63 characters. **Every display on the network needs
-  its own name.**
+- **DNS name**: the device is also reachable as `http://<name>.local/` (mDNS), default
+  `split-flap`. Since ESPMaster 5.0.7 this is also the name the router sees (before, every display
+  reported itself as `Split-Flap`). Letters, digits and hyphens, 1-32 characters. **Every display
+  on the network needs its own name.**
 - **DNS name in the router** (optional): if your router gives the device a name (e.g.
   `split-flap.fritz.box`), enter it here. For security the device only answers requests addressed to
-  its IP address, its mDNS name (with or without `.local`) and this name.
+  its IP address, its DNS name (with or without `.local`) and this name. After changing the DNS name
+  above, the router's name usually changes too - enter the new one here.
 - **Hotspot password** for the setup hotspot `Split-Flap-AP`:
   - *Random, shown on the display* (default): a new 8-character password every time the hotspot
     opens, shown on the flaps (in parts if there are fewer than 8 units).
@@ -43,7 +45,7 @@ to every device; on an extension device the setting is greyed out.
 
 ![Crash log tab](images/system-crash-log.png)
 
-**Open crash log** shows what the device saved before its last automatic restarts (exception type,
+**Show crash log** shows what the device saved before its last automatic restarts (exception type,
 addresses, stack). It survives reboots and is mainly useful when reporting a problem.
 
 ## Access control

@@ -28,6 +28,9 @@ further - the **offset**. It differs from unit to unit; a good start is about **
 2. The unit does a full revolution to home with the new offset and ends on the blank flap.
 3. If the blank flap isn't exactly in place, adjust the value and repeat.
 
+Saving the value the unit already has sends nothing (the unit would not move); use **Reset unit
+calibration** to make the units home again.
+
 The offset is stored in the unit and survives power cuts and firmware updates over I2C. Erasing the
 chip over ISP clears it - note the values before you do that.
 
