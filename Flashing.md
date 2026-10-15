@@ -32,6 +32,8 @@ To build them yourself, follow
 > ⚠️ **Build ESPMaster only with `firmware/compile-espmaster.sh`.** The firmware needs the flash
 > layout `eesz=4M1M` and two linker flags. A build without `eesz=4M1M` compiles without any error,
 > but the device then can't find its settings (it looks factory-reset) and OTA updates fail halfway.
+> Since ESPMaster 5.0.9 the library ESPAsyncWebSrv also needs the patch from `firmware/patches/`
+> (limits for incoming requests); without it the build stops with an error.
 
 ## ESPMaster: first installation over the serial cable
 
