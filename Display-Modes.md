@@ -63,8 +63,10 @@ Shows today's date.
 | `EEE` / `EEEE` | Weekday, short / long (English) | `MON` / `MONDAY` |
 | `yyyy` / `yy` | Year | `2026` / `26` |
 
-Other characters such as `:` `.` `-` or spaces are shown as they are. Keep the result within the
-number of units - the display only has as many characters as units.
+Other characters such as `:` `.` `-` or spaces are shown as they are. Text in single quotes is shown
+literally even if it contains token letters, e.g. `HH:mm 'UHR'` → `14:05 UHR` (`''` gives a quote
+itself; before ESPMaster 5.0.8 letters outside the tokens could turn into numbers). Keep the result
+within the number of units - the display only has as many characters as units.
 
 ## Countdown
 

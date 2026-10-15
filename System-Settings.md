@@ -45,8 +45,8 @@ to every device; on an extension device the setting is greyed out.
 
 ![Crash log tab](images/system-crash-log.png)
 
-**Show crash log** shows what the device saved before its last automatic restarts (exception type,
-addresses, stack). It survives reboots and is mainly useful when reporting a problem.
+**Show crash log** shows what the device saved before its last automatic restarts (since ESPMaster
+5.0.8 with the firmware version and uptime, then exception type, addresses, stack). It survives reboots and is mainly useful when reporting a problem.
 
 ## Access control
 
