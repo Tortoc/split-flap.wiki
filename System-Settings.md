@@ -41,6 +41,9 @@ window may cross midnight (e.g. 22:00-07:00). Scheduled messages that fall into 
 shown when they end. In a [multi-device group](#multi-device-group) the primary's quiet hours apply
 to every device; on an extension device the setting is greyed out.
 
+Quiet hours only apply once the device knows the time (from an RTC module or the internet). Since
+ESPMaster 5.0.10 a display without RTC no longer goes blank right after a restart.
+
 ## Crash log
 
 ![Crash log tab](images/system-crash-log.png)
@@ -100,6 +103,10 @@ Setting up a group:
 
 Give every device its own [DNS name](#network). Each extension uses its own speed setting; the
 animation runs across all devices as one.
+
+An extension device takes its text only from the primary: since ESPMaster 5.0.10 it refuses
+`/api/text` (HTTP 409) and MQTT texts. **Reset units** still works on it; afterwards it shows the
+primary's last line again.
 
 ## Help
 

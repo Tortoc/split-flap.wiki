@@ -172,7 +172,8 @@ Settings are not affected. Reload the page afterwards.
 
 Needs the twiboot bootloader on the units (see above).
 
-1. Choose `Unit.bin` (the raw binary, not `Unit.hex`) and press **Upload**.
+1. Choose `Unit.bin` (the raw binary, not `Unit.hex`) and press **Upload**. Since ESPMaster 5.0.10
+   the update refuses any other file (for example `twiboot.bin`) before the unit is touched.
 2. Pick **All units** or **One unit** and start the update.
 3. Each unit restarts into its bootloader, gets the new firmware page by page with verification and
    then starts it. The units are updated one after another; with *All units* the update stops at the

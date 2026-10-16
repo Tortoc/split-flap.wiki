@@ -16,7 +16,9 @@ mode, see [Web UI](Web-UI#settings-shared-by-every-mode).
   display is split with a hyphen.
 - **+ Newline** inserts `\n`, which forces a line break at that point.
 - A single line is shown exactly as typed, so leading or repeated spaces can be used to position
-  text.
+  text - as long as it fits and contains no `\n`. Otherwise the spaces at the ends and doubled
+  spaces are dropped (before ESPMaster 5.0.10 a trailing `\n` showed as `?N` and the last character
+  could get lost).
 
 ### Scheduling a message
 
@@ -31,6 +33,9 @@ until then.
 | on | the display switches to Text mode with this message and stays there. |
 
 - Up to 20 scheduled messages, together at most 4000 characters. A time in the past is refused.
+- Dates up to 2037-12-31: the device counts time in 32-bit seconds, which end on 2038-01-19. Later
+  dates are refused (since ESPMaster 5.0.10; before, they were silently changed). The same applies
+  to Countdown, Countup and Rotation.
 - During [quiet hours](System-Settings#quiet-hours) a due message waits until they end.
 - Scheduled messages are kept across reboots.
 
