@@ -37,6 +37,9 @@ until then.
   dates are refused (since ESPMaster 5.0.10; before, they were silently changed). The same applies
   to Countdown, Countup and Rotation.
 - During [quiet hours](System-Settings#quiet-hours) a due message waits until they end.
+- If the display is narrower than usual when a message is due (no units detected, an extension
+  device unreachable), the message waits instead of being dropped as too long (since ESPMaster
+  5.0.11).
 - Scheduled messages are kept across reboots.
 
 The list **Scheduled messages** at the bottom of the page shows every pending message in every

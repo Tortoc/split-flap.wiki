@@ -9,7 +9,9 @@ here needs the **Submit** button of the main page.
   [First start](Flashing#first-start-and-wifi-setup)).
 - **Connect directly to a different WiFi network** without the hotspot: **Scan for networks**, pick
   one, enter the password. The device drops the current WiFi at once; if the new one doesn't work,
-  it returns to the previous network after about 15 seconds.
+  it returns to the previous network after about 15 seconds. Since ESPMaster 5.0.11 a further switch
+  works right away; before, it was refused until the device restarted if the result page couldn't
+  reach the device any more (new network, new IP).
 - **DNS name**: the device is also reachable as `http://<name>.local/` (mDNS), default
   `split-flap`. Since ESPMaster 5.0.7 this is also the name the router sees (before, every display
   reported itself as `Split-Flap`). Letters, digits and hyphens, 1-32 characters. **Every display
